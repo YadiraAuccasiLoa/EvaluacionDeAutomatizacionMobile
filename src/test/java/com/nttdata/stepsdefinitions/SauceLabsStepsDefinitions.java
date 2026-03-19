@@ -1,13 +1,11 @@
-package com.examen.stepsdefinitions;
+package com.nttdata.stepsdefinitions;
 
-import com.examen.screens.ShopScreen;
-import com.examen.steps.SauceLabsSteps;
+import com.nttdata.steps.SauceLabsSteps;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import net.serenitybdd.annotations.Steps;
-import org.junit.Assert;
 
 // Clase que define la conexión entre los pasos Gherkin y la lógica de automatización
 public class SauceLabsStepsDefinitions {

@@ -1,6 +1,6 @@
-package com.examen.steps;
+package com.nttdata.steps;
 
-import com.examen.screens.ShopScreen;
+import com.nttdata.screens.ShopScreen;
 import org.junit.Assert;
 
 // Clase que contiene las acciones que se usarán en los Steps del escenario

@@ -1,4 +1,4 @@
-package com.examen.screens;
+package com.nttdata.screens;
 
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.pagefactory.AndroidFindBy;
